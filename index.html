@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110d">
+  <meta name="description" content="Jed Buñales — aspiring IT Support Technician and TVL-CSS student.">
+  <title>Jed Buñales | IT Support Portfolio</title>
+  <style>
+    :root{--bg:#07110d;--panel:#0d1a14;--panel2:#102219;--line:#1d3829;--green:#39d98a;--mint:#a5f3c7;--text:#eef8f1;--muted:#a2b5a9;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123522 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#07110de8;backdrop-filter:blur(16px);border-bottom:1px solid #1a3024}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--green)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--mint)}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:80px 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--mint);font-size:.82rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+    h1{font-size:clamp(3rem,7vw,5.7rem);line-height:.98;letter-spacing:-.065em;margin:22px 0}
+    h1 span{color:var(--green)}.lead{max-width:620px;color:var(--muted);font-size:1.12rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border-radius:10px;border:1px solid var(--line);font-weight:700;display:inline-flex;align-items:center;gap:9px;transition:.2s}
+    .btn.primary{background:var(--green);color:#052012;border-color:var(--green)}.btn:hover{transform:translateY(-2px);border-color:var(--green)}
+    .photo-shell{position:relative;max-width:390px;justify-self:center;width:100%}.photo-shell:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #34734f;border-radius:24px}
+    .photo{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:24px;border:1px solid #31533e;filter:saturate(.82)}
+    .photo-tag{position:absolute;bottom:20px;left:-25px;background:#0d1a14;border:1px solid var(--line);padding:12px 16px;border-radius:12px;color:var(--mint);font-size:.85rem}
+    section{padding:82px 0;border-top:1px solid #173023}.section-label{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.045em;line-height:1.1;margin:12px 0 24px}.section-intro{color:var(--muted);max-width:700px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}.info-card,.skill-card,.project-card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:16px;border-radius:12px;background:#09150f;border:1px solid #1b3526}.fact small{display:block;color:var(--muted);margin-bottom:5px}.fact strong{font-size:.98rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.skill-card h3{margin:0 0 8px;font-size:1.05rem}.skill-card p{color:var(--muted);font-size:.92rem;margin:0}.skill-icon{font-size:1.35rem;color:var(--green);margin-bottom:12px}
+    .timeline{border-left:1px solid #2a6040;padding-left:24px;margin-top:28px}.timeline-item{position:relative;padding-bottom:22px}.timeline-item:before{content:"";position:absolute;width:9px;height:9px;background:var(--green);border-radius:50%;left:-29px;top:8px}.timeline-item p{margin:4px 0;color:var(--muted)}
+    .project-card{margin-top:28px;display:flex;justify-content:space-between;gap:20px;align-items:center}.project-card p{margin:6px 0 0;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,#10291c,#0b1710);border:1px solid #285239;border-radius:22px;padding:36px}.contact p{color:var(--muted);max-width:650px}
+    footer{padding:28px 0;color:#82968a;font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:45px;padding:65px 0}.photo-shell{max-width:310px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.navlinks{gap:13px;font-size:.82rem}}
+    @media(max-width:520px){.wrap{width:min(100% - 30px,var(--max))}nav{height:auto;min-height:68px;align-items:flex-start;padding:18px 0;flex-direction:column}.navlinks{width:100%;overflow:auto;padding-bottom:3px}.hero{min-height:auto}.skills{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.photo-tag{left:-8px}.project-card{align-items:flex-start;flex-direction:column}section{padding:62px 0}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">JED<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Aspiring IT Support Technician</div>
+      <h1>Hi, I'm<br><span>Jed Buñales.</span></h1>
+      <p class="lead">A TVL-CSS student building practical skills in computer hardware, troubleshooting, Windows installation, and networking. I'm eager to keep learning and grow in the IT field.</p>
+      <div class="actions"><a class="btn primary" href="#about">Explore my profile ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="photo-shell"><img class="photo" src="assets/profile-photo.webp" alt="Portrait of Jed Buñales"><div class="photo-tag">Learning • Building • Troubleshooting</div></div>
+  </div>
+
+  <section id="about"><div class="wrap about-grid">
+    <div><div class="section-label">01 / About me</div><h2>Curious about technology.<br>Focused on practical solutions.</h2>
+      <p class="section-intro">I'm a Grade 12 TVL-CSS student interested in information technology and IT support. I enjoy understanding how computers work, solving technical problems, and developing hands-on skills that can help people use technology confidently.</p>
+      <p class="section-intro">My goal is to begin a career as an IT Support Technician, continue improving my technical knowledge, and gain real-world experience.</p>
+    </div>
+    <div class="info-card"><div class="facts">
+      <div class="fact"><small>Career goal</small><strong>IT Support Technician</strong></div>
+      <div class="fact"><small>Track</small><strong>TVL – CSS</strong></div>
+      <div class="fact"><small>Education level</small><strong>Grade 12</strong></div>
+      <div class="fact"><small>Expected graduation</small><strong>2027</strong></div>
+    </div></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-label">02 / Technical skills</div><h2>Tools and skills I'm developing.</h2>
+    <p class="section-intro">Hands-on foundations in computer systems servicing and everyday technical support.</p>
+    <div class="skills">
+      <article class="skill-card"><div class="skill-icon">▣</div><h3>PC Assembly</h3><p>Basic computer assembly, disassembly, and component familiarity.</p></article>
+      <article class="skill-card"><div class="skill-icon">⌘</div><h3>Troubleshooting</h3><p>Basic hardware and software diagnosis and problem-solving.</p></article>
+      <article class="skill-card"><div class="skill-icon">◫</div><h3>Windows Installation</h3><p>Operating system installation and basic setup.</p></article>
+      <article class="skill-card"><div class="skill-icon">⌁</div><h3>Networking</h3><p>Basic networking concepts and connectivity support.</p></article>
+      <article class="skill-card"><div class="skill-icon">⟷</div><h3>RJ45 Crimping</h3><p>Network cable preparation and connector crimping.</p></article>
+      <article class="skill-card"><div class="skill-icon">⚙</div><h3>Driver Configuration</h3><p>Installing and configuring device drivers.</p></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-label">03 / Education</div><h2>My learning journey.</h2>
+    <div class="timeline"><div class="timeline-item"><strong>Grade 12 — TVL, Computer Systems Servicing</strong><p>New Society National High School</p><p>Expected graduation: 2027</p></div></div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-label">04 / Projects & experience</div><h2>Learning through hands-on work.</h2>
+    <div class="project-card"><div><strong>Technical projects coming soon</strong><p>I'm working on building and documenting practical IT projects. This section will grow as I complete more work.</p></div><span class="eyebrow">In progress</span></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact">
+    <div class="section-label">05 / Contact</div><h2>Let's connect.</h2>
+    <p>I'm open to learning opportunities, collaboration, and conversations about technology and IT support.</p>
+    <div class="actions"><a class="btn primary" href="https://www.linkedin.com/" target="_blank" rel="noopener">Find me on LinkedIn ↗</a></div>
+    <p style="font-size:.82rem;margin-bottom:0">Replace the LinkedIn link with your personal profile URL before publishing.</p>
+  </div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Jed Buñales</span><span>Designed with curiosity and a passion for technology.</span></footer>
+</body></html>
